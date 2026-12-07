@@ -2,7 +2,7 @@
   "name": "pins",
   "package": "pins",
   "version": "1.0.0",
-  "title": "مكتبة pins — مكتبة pins للغة APL للغة APL",
+  "title": "مكتبة pins للغة APL",
   "description": "مكتبة pins للغة APL. كلمات عربية للغة APL تلف حزمة pins.",
   "entry": "pins_funcs.py",
   "license": "PSF-2.0",
