@@ -1,20 +1,20 @@
 {
-  "name": "pins",
-  "package": "pins",
-  "version": "1.0.0",
-  "title": "مكتبة pins للغة APL",
-  "description": "مكتبة pins للغة APL. كلمات عربية للغة APL تلف حزمة pins.",
-  "entry": "pins_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pins"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pins"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pins"
+ "name": "pins",
+ "package": "pins",
+ "version": "1.0.0",
+ "title": "مكتبة pins للغة APL",
+ "description": "نشر مجموعات البيانات والنماذج ومشاركتها بأسماء عربية: اللوحات والتخزين المؤقت والسائقون.",
+ "entry": "pins_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pins"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pins"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pins"
 }
